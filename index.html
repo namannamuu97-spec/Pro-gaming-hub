@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b18">
+    <meta name="description" content="Free online gaming website with fun browser games, cool design and mobile support.">
+    <title>PRO GAMING HUB — Free Browser Games</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="PRO GAMING HUB home">PRO <span>GAMING HUB</span></a>
+      <nav aria-label="Main navigation"><a href="#games">Games</a><a href="#about">About</a></nav>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="tag">WELCOME, PLAYER</div>
+        <h1>PLAY MORE.<br><span>WIN YOUR BEST.</span></h1>
+        <p>Welcome to your gaming zone. Pick a game, challenge your skills and beat your own high score. Free to play in your browser!</p>
+        <a class="btn" href="#games">EXPLORE GAMES <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section aria-labelledby="games">
+        <h2 id="games">🎯 Choose Your Game</h2>
+        <div class="games">
+          <article class="card">
+            <div class="emoji" aria-hidden="true">⚡</div>
+            <div class="card-heading"><h3>Reaction Rush</h3><span class="best-score" data-score="reaction">BEST —</span></div>
+            <p>Wait for the green signal and test your reaction speed.</p>
+            <button class="play" type="button" data-game="reaction">PLAY NOW <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="card">
+            <div class="emoji" aria-hidden="true">⭕</div>
+            <div class="card-heading"><h3>Tic Tac Toe</h3><span class="best-score">2 PLAYERS</span></div>
+            <p>Play the classic X and O game against a friend on one device.</p>
+            <button class="play" type="button" data-game="tictactoe">PLAY NOW <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="card">
+            <div class="emoji" aria-hidden="true">🧠</div>
+            <div class="card-heading"><h3>Memory Match</h3><span class="best-score" data-score="memory">BEST —</span></div>
+            <p>Flip the cards and match all the emoji pairs.</p>
+            <button class="play" type="button" data-game="memory">PLAY NOW <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section id="game" aria-live="polite" aria-label="Game area" tabindex="-1" hidden></section>
+
+      <section class="about-section" id="about">
+        <h2>🌟 About Pro Gaming Hub</h2>
+        <p class="about">A fun mini gaming website. No account, payment, betting or download needed. Games run right here in your browser.</p>
+        <div class="perks"><span>✦ Always free</span><span>⌁ Works on mobile</span><span>↗ No sign-up</span></div>
+      </section>
+    </main>
+    <footer>© <span id="year">2026</span> PRO GAMING HUB · GAME ON!</footer>
+  </body>
+</html>
